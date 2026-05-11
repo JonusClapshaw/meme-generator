@@ -1,4 +1,4 @@
-import trollFace from "../assets/hero.png"
+import trollFace from "../assets/meme.png"
 
 export default function Header() {
     return (
